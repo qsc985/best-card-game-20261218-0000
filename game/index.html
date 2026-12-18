@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Emberfall Duels — a three-lane card duel</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="app">
+  <header id="opponentBar" class="duelist-bar foe"></header>
+  <section id="opponentHand" class="hand-row foe-hand" aria-label="Opponent hand, face up"></section>
+  <main id="lanes" aria-label="Three lanes of battle"></main>
+  <section id="playerRow">
+    <aside id="playerPanel" class="side-panel"></aside>
+    <div id="playerHand" class="hand-row your-hand" aria-label="Your hand"></div>
+    <aside id="actionPanel" class="side-panel"></aside>
+  </section>
+  <footer id="statusBar"></footer>
+</div>
+
+<div id="titleScreen" class="overlay hidden"></div>
+<div id="endScreen" class="overlay hidden"></div>
+<div id="toast" class="hidden" role="status"></div>
+
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
